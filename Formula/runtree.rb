@@ -1,28 +1,28 @@
 class Runtree < Formula
   desc "Worktree-aware local stack orchestrator with PTY panes, proxy, and TUI"
   homepage "https://github.com/chandruscm/runtree"
-  version "0.1.0-alpha.1"
+  version "0.1.0-alpha.2"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/chandruscm/runtree/releases/download/v#{version}/runtree-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "860e7773020664eed7066f89d3f88e402d7f6717983a06bbc30a1171e1a955c1"
+      sha256 "c9de4d8a132f829e8acbf4003c32824317875bcb11db2f1531e6d4bbd0d9ab98"
     end
     on_intel do
       url "https://github.com/chandruscm/runtree/releases/download/v#{version}/runtree-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "1deb86ad397bd99de48f3a5df9352255a721ba8d70d47ccc3ac41192f385cb44"
+      sha256 "6e214437ac089981775e55b909f9a7543c5b5ffbd4057ec10e91b0611ef727c2"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/chandruscm/runtree/releases/download/v#{version}/runtree-v#{version}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "ec6f774bc0e466827ec613a9dfcd23548f83aa48630bd89f0ed0a3b0d304f2c0"
+      sha256 "ba3b05582010a0b486ee53f66a05bb1fb422e78120cb5b84a1b3920ce0a5740e"
     end
     on_intel do
       url "https://github.com/chandruscm/runtree/releases/download/v#{version}/runtree-v#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "3ef89e78eb3da3cb912bc05520890ca90b35ae091e1317ef4d8659f921a8dd61"
+      sha256 "e0b37edfe28d2f0fba7af06176a45d37eb3a4573bc09e99e501037ec74425a2a"
     end
   end
 
